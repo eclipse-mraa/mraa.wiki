@@ -9,7 +9,7 @@ This does not work for me :
  * added the gpio group
  * added file /etc/udev/rules.d/80-com-gpio.rules with this content
  * when adding a led \:
-`̀``
+```
 >>> led = mraa.Gpio(13)
 Traceback (most recent call last):
   File "<stdin>", line 1, in <module>
