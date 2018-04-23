@@ -1,4 +1,4 @@
-Lets try and get the rules built up so non-root can access the IO on edison
+Lets try and get the rules built up so non-root can access the IO on Edison
 
 From @deadprogram & @tingleby
 ```
@@ -18,5 +18,6 @@ Traceback (most recent call last):
 ValueError: Invalid GPIO pin specified
 ```
 Does anybody have a solution that really WORKS ? Thanks
- 
+
+Emutex provides Udev rules for the Up & Up^2 boards to enable GPIO, PWM, I2C, SPI and UART from user space. The details can be found [here](https://wiki.up-community.org/Ubuntu#Enable_the_HAT_functionality_from_userspace). These can be used as a reference for other Linux boards as well.
  
